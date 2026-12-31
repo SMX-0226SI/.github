@@ -62,20 +62,19 @@ $$
 
 Es detallen a continuació els instruments d'avaluació:
 
-a. Exàmens (30%)
+a. Continguts (70%)
 
-Consisteix en una prova teòrico-pràctica realitzada en finalitzar el Nucli Formatiu corresponent.
+- En els RA que es consideri necessari, es realitzarà una prova, que consistirà en una prova teòrico-pràctica realitzada en finalitzar el Nucli Formatiu corresponent amb un pes del 40% del bloc `contigunts`.
 
-- Requisit: Cal obtenir una **nota mínima de 4,0** a l'examen per poder fer mitjana amb les activitats. Si la nota és inferior, la qualificació de l'RA serà la de l'examen.
+   - **Requisit**: Cal obtenir una **nota mínima de 4,0** a l'examen per poder fer mitjana amb les activitats. Si la nota és inferior, la qualificació de l'RA serà la de l'examen.
 
-b. Activitats i Seguiment (40%)
+- Activitats i Seguiment
 
-Aquesta part de la nota inclou la mitjana de les pràctiques, exercicis entregables.
+  - Aquesta part de la nota inclou la mitjana de les pràctiques, exercicis entregables i tindrà un pes del 60% en els RA amb examen o del 100% en els que no.
+  - Sistema de puntuació: Si una activitat s'avalua amb escala qualitativa, l'equivalència és: FET = 10 punts; NO FET = 0 punts. La resta de les activitats s'avaluen amb escala numèrica de 0 a 10 punts. La mitjana ponderada d'aquestes activitats serà la nota final d'aquesta part de l'avaluació.
+  - **Obligatorietat**: L'entrega de les activitats és obligatòria per poder ser avaluat del RA corresponent.
 
-- Sistema de puntuació: Si una activitat s'avalua amb escala qualitativa, l'equivalència és: FET = 10 punts; NO FET = 0 punts. La resta de les activitats s'avaluen amb escala numèrica de 0 a 10 punts. La mitjana ponderada d'aquestes activitats serà la nota final d'aquesta part de l'avaluació.
-- **Obligatorietat**: L'entrega de les activitats és obligatòria per poder ser avaluat del RA corresponent.
-
-c. Competències personals i socials (30%)
+b. Competències personals i socials (30%)
 
 **Superar el 20% de faltes d'assistència (justificades o no)** respecte a la durada total del mòdul, segons determina la normativa del Departament d'Educació, comportarà la pèrdua del dret a ser avaluat mitjançant el sistema ordinari. En aquest cas, l'alumne haurà de realitzar una prova extraordinària que inclogui tots els RA del mòdul.
 
