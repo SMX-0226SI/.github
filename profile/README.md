@@ -57,7 +57,7 @@ Per aprovar el mòdul professional:
 Cada Resultat d'Aprenentatge s'avalua de manera independent seguint la següent distribució ponderada:
 
 $$
-Q_{RA} = 35\% Examen + 35\% Activitats + 30\% CPO
+Q_{RA} = 70\% CONTINGUTS + 30\% CPO
 $$
 
 Es detallen a continuació els instruments d'avaluació:
